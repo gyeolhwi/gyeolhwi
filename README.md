@@ -10,7 +10,7 @@
 
 결국 좋은 결과는 더 많은 기능보다 더 나은 판단에서 나온다고 생각합니다.
 
-## CAPABILITIES
+## TOOLS & STACK
 
 ### Workflow
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/claude.svg" /><img src="./assets/icons/claude.svg" alt="Anthropic" width="18" height="18" /></picture> [Claude](https://claude.ai/) &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/codex.svg" /><img src="./assets/icons/codex.svg" alt="OpenAI" width="18" height="18" /></picture> [Codex](https://github.com/openai/codex) &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/hermes.svg" /><img src="./assets/icons/hermes.svg" alt="Hermes Agent" width="18" height="18" /></picture> [Hermes Agent](https://hermes-agent.nousresearch.com/)
