@@ -29,7 +29,3 @@
 - 작게 확인하고, 다음 판단을 위한 흔적을 남깁니다.
 - 익숙한 도구도 목적과 제약에서 다시 고릅니다.
 - 자동화는 화려함보다 놓침을 줄이는 방향을 우선합니다.
-
-<p align="center">
-  <a href="https://github.com/gyeolhwi">github.com/gyeolhwi</a>
-</p>
