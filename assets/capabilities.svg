@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+  <title id="title">gyeolhwi capabilities</title>
+  <desc id="desc">A text-only four-rail capability map. It lists Workflow: Claude, Codex, Hermes Agent; Backend and Data: Java, Spring, MySQL, Supabase; Interface and Delivery: TypeScript, React, Vite, Firebase Storage, Vercel, AWS S3; Systems and Automation: Python, Docker, GitHub, Google Apps Script, Ubuntu, AWS EC2. Brand marks are intentionally not drawn here; verified local SVG icons appear inline in the README.</desc>
+  <rect width="920" height="620" rx="24" fill="#11121A"/>
+  <style>
+    .label { font: 700 15px ui-sans-serif, system-ui, sans-serif; letter-spacing: .5px; fill: #F4F1FF; }
+    .tool { font: 600 14px ui-sans-serif, system-ui, sans-serif; fill: #E7E4ED; }
+    .sub { font: 500 12px ui-sans-serif, system-ui, sans-serif; letter-spacing: .7px; fill: #A8A4B2; }
+  </style>
+  <g transform="translate(28 28)">
+    <rect width="864" height="92" rx="16" fill="#191A25"/><rect width="6" height="92" rx="3" fill="#6B5CE7"/>
+    <text class="label" x="28" y="38">WORKFLOW</text><text class="sub" x="28" y="60">DECIDE · ORCHESTRATE</text>
+    <text class="tool" x="224" y="50">Claude  ·  Codex  ·  Hermes Agent</text>
+  </g>
+  <g transform="translate(28 136)">
+    <rect width="864" height="92" rx="16" fill="#191A25"/><rect width="6" height="92" rx="3" fill="#49A078"/>
+    <text class="label" x="28" y="38">BACKEND &amp; DATA</text><text class="sub" x="28" y="60">SERVICE · DATA</text>
+    <text class="tool" x="224" y="50">Java  ·  Spring  ·  MySQL  ·  Supabase</text>
+  </g>
+  <g transform="translate(28 244)">
+    <rect width="864" height="152" rx="16" fill="#191A25"/><rect width="6" height="152" rx="3" fill="#E2AE48"/>
+    <text class="label" x="28" y="38">INTERFACE &amp;</text><text class="label" x="28" y="58">DELIVERY</text><text class="sub" x="28" y="84">SCREEN · DELIVERY</text>
+    <text class="tool" x="224" y="48">TypeScript  ·  React  ·  Vite</text>
+    <text class="tool" x="224" y="84">Firebase Storage  ·  Vercel  ·  AWS S3</text>
+  </g>
+  <g transform="translate(28 412)">
+    <rect width="864" height="180" rx="16" fill="#191A25"/><rect width="6" height="180" rx="3" fill="#D95D39"/>
+    <text class="label" x="28" y="48">SYSTEMS &amp;</text><text class="label" x="28" y="68">AUTOMATION</text><text class="sub" x="28" y="91">RUN · CONNECT</text>
+    <text class="tool" x="224" y="48">Python  ·  Docker  ·  GitHub</text>
+    <text class="tool" x="224" y="84">Google Apps Script  ·  Ubuntu  ·  AWS EC2</text>
+  </g>
+</svg>
