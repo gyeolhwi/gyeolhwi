@@ -12,10 +12,6 @@
 
 ## CAPABILITIES
 
-<p align="center">
-  <img src="./assets/capabilities.svg" alt="Workflow, Backend and Data, Interface and Delivery, Systems and Automation의 네 가지 텍스트 역량 rail과 모든 도구 이름을 보여주는 보조 그래픽" width="100%" />
-</p>
-
 ### Workflow
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/claude.svg" /><img src="./assets/icons/claude.svg" alt="Anthropic" width="18" height="18" /></picture> [Claude](https://claude.ai/) &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/codex.svg" /><img src="./assets/icons/codex.svg" alt="OpenAI" width="18" height="18" /></picture> [Codex](https://github.com/openai/codex) &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dark/hermes.svg" /><img src="./assets/icons/hermes.svg" alt="Hermes Agent" width="18" height="18" /></picture> [Hermes Agent](https://hermes-agent.nousresearch.com/)
 
