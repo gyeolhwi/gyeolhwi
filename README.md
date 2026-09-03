@@ -1,4 +1,4 @@
-<p align="center"><strong>gyeolhwi — just enough. neatly.</strong></p>
+<p align="center"><strong>just enough.</strong> <em>neatly.</em></p>
 
 <p align="center">적절한 개입과 필요한 만큼의 기술로, 사용성과 실무 효율을 함께 챙깁니다.</p>
 
