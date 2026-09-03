@@ -1,6 +1,6 @@
 <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><style type="text/css"><![CDATA[
 /* GitHub dark-theme contrast presentation; source brand geometry is unchanged. */
-path, circle, ellipse, polygon, polyline, line, rect { fill: #C9D1D9 !important; stroke: #C9D1D9 !important; }
+path, circle, ellipse, polygon, polyline, line, rect { fill: #10A37F !important; stroke: #10A37F !important; }
 [fill="none"], [style*="fill:none"] { fill: none !important; }
 [stroke="none"], [style*="stroke:none"] { stroke: none !important; }
 #Icon-Architecture-BG rect { fill: none !important; stroke: none !important; }
